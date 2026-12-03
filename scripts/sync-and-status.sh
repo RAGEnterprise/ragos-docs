@@ -5,7 +5,7 @@
 
 set -euo pipefail
 
-ROOT="/home/garton/Projetos/garos-dev"
+ROOT="/home/ragton/Projetos/garos-dev"
 REPOS=(GAROS GAROSInstaller gar garos-control-api garos-control-web Artigo-latex-tamplat)
 
 printf "%-22s %-10s %-10s %-8s %-10s %s\n" "REPO" "BRANCH" "REMOTE" "Δ" "DIRTY" "LAST TAG"
